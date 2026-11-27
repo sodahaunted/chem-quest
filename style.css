@@ -45,6 +45,18 @@ p {
     padding: 3px;
     margin: 0;
 }
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+li {
+    font-size: 16px;
+    color: #874115;
+    text-align: left;
+    padding: 1px 0px 0px 2px;
+    margin: 0px 0px 0px 20px;
+}
 a {
     color: #b41f1f;
 }
@@ -58,6 +70,8 @@ mark {
     color: #2c0101;
     background-color:#ffe9b0;
 }
+
+
 .divider {
     background-color: #9f4a15;
 }
